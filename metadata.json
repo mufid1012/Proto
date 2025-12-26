@@ -1,0 +1,7 @@
+{
+  "name": "PL03 - PL04 Protoypiong",
+  "description": "A comprehensive basketball coaching dashboard for player statistics, performance tracking, and comparative analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
